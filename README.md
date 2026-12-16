@@ -1,7 +1,7 @@
-# skia-native-win32-x86_64-1 — native generation 1
+# skia-native-win32-arm64-1 — native generation 1
 
 This package redistributes unmodified binaries from the [SkiaSharp project](https://github.com/mono/SkiaSharp)
-(the `win-x64` libraries of the SkiaSharp 3.119.1 and HarfBuzzSharp 8.3.1.2 NuGet packages).
+(the `win-arm64` libraries of the SkiaSharp 3.119.1 and HarfBuzzSharp 8.3.1.2 NuGet packages).
 Original licenses and third-party notices are included in licenses/.
 Publication awaits the full manual release gate and separate authorization.
 This product includes DNG technology under license by Adobe Systems Incorporated.
