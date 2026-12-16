@@ -1,28 +1,28 @@
 {
   "files": {
     "harfbuzz": {
-      "archive_member": "runtimes/linux-x64/native/libHarfBuzzSharp.so",
+      "archive_member": "runtimes/linux-arm64/native/libHarfBuzzSharp.so",
       "archive_sha256": "ac853418f917cd44062996ed56194306f7712081020893bf61d8c42525966d5f",
       "asset_version": "8.3.1.2",
       "filename": "libHarfBuzzSharp.so",
-      "sha256": "c952458933ea7f1ce66ade61fa32e708df7dfb2ab8bae77ed5ec06f49223a75c",
-      "size": 2471408
+      "sha256": "d9f2d50d113d438b2623b4a2a6dcc6a5cd8445947630734f3a5fe5843718625b",
+      "size": 2221048
     },
     "skia": {
-      "archive_member": "runtimes/linux-x64/native/libSkiaSharp.so",
+      "archive_member": "runtimes/linux-arm64/native/libSkiaSharp.so",
       "archive_sha256": "4d363a6f114f936ec964a79f8af6fe37f9347930064e5983472851bd9e068e67",
       "asset_version": "3.119.1",
       "filename": "libSkiaSharp.so",
-      "sha256": "60d85e06fe74c61db577c2a58311b1567d2b9cba137510d22795bffdc7766e8a",
-      "size": 9030712
+      "sha256": "2f5b816cac5326efbb7b9a8b0204109787bf0db6ed85110dd8c28cf00b08ca79",
+      "size": 8424192
     }
   },
   "generation": 1,
   "local_experiment": false,
   "lock_sha256": "cedb98b95669892df28fb83273f724dfaa333f79af1df834279fa4a4516bc250",
-  "package": "skia-native-x86_64-linux-1",
+  "package": "skia-native-aarch64-linux-1",
   "package_version": "1.0",
-  "redistribution_review": "approved",
+  "redistribution_review": "pending",
   "schema": 1,
   "support_configuration": {
     "filename": "skia-fonts-1.conf.in",
@@ -32,12 +32,8 @@
   },
   "support_dependencies": [
     {
-      "name": "draw-x86_64-linux-natipkg-4",
-      "platform": "\"x86_64-linux-natipkg\""
-    },
-    {
-      "name": "draw-ttf-x86_64-linux-natipkg",
-      "platform": "\"x86_64-linux-natipkg\""
+      "name": "draw-ttf-aarch64-linux-natipkg",
+      "platform": "\"aarch64-linux-natipkg\""
     }
   ],
   "target": "linux",
