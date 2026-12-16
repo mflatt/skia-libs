@@ -1,6 +1,7 @@
 {
   "files": {
     "harfbuzz": {
+      "archive_member": "runtimes/linux-x64/native/libHarfBuzzSharp.so",
       "archive_sha256": "ac853418f917cd44062996ed56194306f7712081020893bf61d8c42525966d5f",
       "asset_version": "8.3.1.2",
       "filename": "libHarfBuzzSharp.so",
@@ -8,6 +9,7 @@
       "size": 2471408
     },
     "skia": {
+      "archive_member": "runtimes/linux-x64/native/libSkiaSharp.so",
       "archive_sha256": "4d363a6f114f936ec964a79f8af6fe37f9347930064e5983472851bd9e068e67",
       "asset_version": "3.119.1",
       "filename": "libSkiaSharp.so",
@@ -23,14 +25,14 @@
   "redistribution_review": "approved",
   "schema": 1,
   "support_configuration": {
-    "filename": "fontconfig/fonts.conf.in",
+    "filename": "skia-fonts-1.conf.in",
     "license": "MIT",
     "sha256": "8237ac365b3021126d0fa0f7a25c551c4b19b44b6387f281dcd9114d31b813c5",
     "size": 966
   },
   "support_dependencies": [
     {
-      "name": "draw-x86_64-linux-natipkg-3",
+      "name": "draw-x86_64-linux-natipkg-4",
       "platform": "\"x86_64-linux-natipkg\""
     },
     {

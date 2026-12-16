@@ -1,10 +1,15 @@
 # skia-native-x86_64-linux-1 — native generation 1
 
-This package redistributes unmodified binaries from the [SkiaSharp project](https://github.com/mono/SkiaSharp).
+This package redistributes unmodified binaries from the [SkiaSharp project](https://github.com/mono/SkiaSharp)
+(the `linux-x64` libraries of the SkiaSharp 3.119.1 and HarfBuzzSharp 8.3.1.2 NuGet packages).
 Original licenses and third-party notices are included in licenses/.
 Publication awaits the full manual release gate and separate authorization.
 This product includes DNG technology under license by Adobe Systems Incorporated.
 Portions of this software are copyright The FreeType Project (www.freetype.org). All rights reserved.
-Ordinary Linux requires OS fontconfig and glibc >= 2.27; natipkg support is declared in info.rkt.
-On natipkg the lazy loader materializes the verified fontconfig template with declared font/cache paths in the addon font cache.
-It selects that file in the native process environment unless FONTCONFIG_FILE is already set. Native library bytes remain unmodified.
+Ordinary Linux requires the OS's fontconfig library and glibc >= 2.27.
+On natipkg, Skia's fontconfig library comes from the declared draw natipkg package,
+and the loader materializes `skia-fonts-1.conf.in` with font and cache paths in the
+addon font cache, selecting it with FONTCONFIG_FILE unless that is already set.
+The libraries are installed directly in Racket's "lib" directory as `libSkiaSharp.so` and
+`libHarfBuzzSharp.so`, their upstream names. `manifest.json` records their
+provenance and checksums; it stays in the package.
