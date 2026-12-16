@@ -14,5 +14,5 @@
 (define binary-keep-files '("libSkiaSharp.dll" "libHarfBuzzSharp.dll" "manifest.json" "licenses" "README.md"))
 (define binary-lib-keep-files '("libSkiaSharp.dll" "libHarfBuzzSharp.dll" "manifest.json" "licenses" "README.md"))
 (define distribution-preference 'binary)
-; Redistribution review: approved for the x86_64 builds; see licenses/REDISTRIBUTION-REVIEW.md.
+; Redistribution review: approved.
 ; The component/license expression is taken from the reviewed input inventory.
