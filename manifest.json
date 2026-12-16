@@ -4,15 +4,15 @@
       "archive_sha256": "306a73e811f7b37540c54e90da11ebc07a6cfa7f68766a6776c5a2ce00180664",
       "asset_version": "8.3.1.2",
       "filename": "libHarfBuzzSharp.dylib",
-      "sha256": "dfaf1adb2772c788bec97f82b282c4e75ba92dfe3a1ffe0cb5449e4158f2c528",
-      "size": 2922800
+      "sha256": "4a01f9a4a4c643b2b25b461c6bc504eea698dcee54feda6cda751d1b4d316c60",
+      "size": 1412016
     },
     "skia": {
       "archive_sha256": "d1024670ef753162d2790a44e19367fca515a0745cacf7836ca925c42541d34a",
       "asset_version": "3.119.1",
       "filename": "libSkiaSharp.dylib",
-      "sha256": "47afd8ebe1f9612916d32ff71140ac4531f2154aa75973c8e9ef047e7ed7a64e",
-      "size": 15383440
+      "sha256": "4c48668779bf2ac5a45c466b2550a90db9873090c53ebe1f25329ec24d79ec5e",
+      "size": 8099280
     }
   },
   "generation": 1,
