@@ -6,12 +6,13 @@
 (define deps '(("base" #:version "8.18")))
 (define license '(MIT AND (BSD-3-Clause AND (Apache-2.0 AND (MIT-Modern-Variant AND (libpng-2.0 AND (Zlib AND (IJG AND (LicenseRef-Adobe-DNG-SDK AND LicenseRef-Microsoft-Visual-Cpp-Runtime)))))))))
 (define install-platform "win32\\x86_64")
-(define copy-foreign-libs '("skia-native-1"))
-(define compile-omit-paths '("skia-native-1" "licenses"))
-(define test-omit-paths '("skia-native-1" "licenses"))
-(define source-keep-files '("skia-native-1" "licenses" "README.md"))
-(define binary-keep-files '("skia-native-1" "licenses" "README.md"))
-(define binary-lib-keep-files '("skia-native-1" "licenses" "README.md"))
+; The libraries are installed directly in Racket's "lib" directory under their upstream names.
+(define copy-foreign-libs '("libSkiaSharp.dll" "libHarfBuzzSharp.dll"))
+(define compile-omit-paths '("libSkiaSharp.dll" "libHarfBuzzSharp.dll" "manifest.json" "licenses"))
+(define test-omit-paths '("libSkiaSharp.dll" "libHarfBuzzSharp.dll" "manifest.json" "licenses"))
+(define source-keep-files '("libSkiaSharp.dll" "libHarfBuzzSharp.dll" "manifest.json" "licenses" "README.md"))
+(define binary-keep-files '("libSkiaSharp.dll" "libHarfBuzzSharp.dll" "manifest.json" "licenses" "README.md"))
+(define binary-lib-keep-files '("libSkiaSharp.dll" "libHarfBuzzSharp.dll" "manifest.json" "licenses" "README.md"))
 (define distribution-preference 'binary)
-; Redistribution review: approved.
+; Redistribution review: approved for the x86_64 builds; see licenses/REDISTRIBUTION-REVIEW.md.
 ; The component/license expression is taken from the reviewed input inventory.

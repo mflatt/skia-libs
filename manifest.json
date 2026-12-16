@@ -1,6 +1,7 @@
 {
   "files": {
     "harfbuzz": {
+      "archive_member": "runtimes/win-x64/native/libHarfBuzzSharp.dll",
       "archive_sha256": "117b14db26273a911dce8ae92a3112bb40400ece9ac4d8a43e9cf8efe97fb6db",
       "asset_version": "8.3.1.2",
       "filename": "libHarfBuzzSharp.dll",
@@ -8,6 +9,7 @@
       "size": 1804848
     },
     "skia": {
+      "archive_member": "runtimes/win-x64/native/libSkiaSharp.dll",
       "archive_sha256": "c923e49fc4ab4a13aa862842df7109e0726df5d7ac0c8482e20008e054018b65",
       "asset_version": "3.119.1",
       "filename": "libSkiaSharp.dll",
